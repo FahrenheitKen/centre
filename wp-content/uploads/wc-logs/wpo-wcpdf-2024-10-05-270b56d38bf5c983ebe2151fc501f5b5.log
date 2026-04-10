@@ -1,0 +1,3 @@
+2024-10-05T10:09:08+00:00 CRITICAL Table 'rwzoycxb_iphone.wp_wcpdf_invoice_number' doesn't exist
+2024-10-05T10:09:31+00:00 INFO Template setting migrated from /home/rwzoycxb/iphonecentre254.com/wp-content/plugins/woocommerce-pdf-invoices-packing-slips/templates/Simple to default/Simple
+2024-10-05T10:25:39+00:00 CRITICAL Table 'rwzoycxb_iphone.wp_wcpdf_packing_slip_number' doesn't exist

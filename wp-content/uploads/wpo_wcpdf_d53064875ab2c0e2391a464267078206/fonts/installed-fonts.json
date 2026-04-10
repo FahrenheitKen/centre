@@ -1,0 +1,26 @@
+{
+    "open sans": {
+        "normal": "\/home\/rwzoycxb\/iphonecentre254.com\/wp-content\/uploads\/wpo_wcpdf_d53064875ab2c0e2391a464267078206\/fonts\/OpenSans-Normal",
+        "bold": "\/home\/rwzoycxb\/iphonecentre254.com\/wp-content\/uploads\/wpo_wcpdf_d53064875ab2c0e2391a464267078206\/fonts\/OpenSans-Bold",
+        "italic": "\/home\/rwzoycxb\/iphonecentre254.com\/wp-content\/uploads\/wpo_wcpdf_d53064875ab2c0e2391a464267078206\/fonts\/OpenSans-Italic",
+        "bold_italic": "\/home\/rwzoycxb\/iphonecentre254.com\/wp-content\/uploads\/wpo_wcpdf_d53064875ab2c0e2391a464267078206\/fonts\/OpenSans-BoldItalic"
+    },
+    "segoe": {
+        "normal": "\/home\/rwzoycxb\/iphonecentre254.com\/wp-content\/uploads\/wpo_wcpdf_d53064875ab2c0e2391a464267078206\/fonts\/Segoe-Normal",
+        "bold": "\/home\/rwzoycxb\/iphonecentre254.com\/wp-content\/uploads\/wpo_wcpdf_d53064875ab2c0e2391a464267078206\/fonts\/Segoe-Bold",
+        "italic": "\/home\/rwzoycxb\/iphonecentre254.com\/wp-content\/uploads\/wpo_wcpdf_d53064875ab2c0e2391a464267078206\/fonts\/Segoe-Italic",
+        "bold_italic": "\/home\/rwzoycxb\/iphonecentre254.com\/wp-content\/uploads\/wpo_wcpdf_d53064875ab2c0e2391a464267078206\/fonts\/Segoe-BoldItalic"
+    },
+    "roboto slab": {
+        "normal": "\/home\/rwzoycxb\/iphonecentre254.com\/wp-content\/uploads\/wpo_wcpdf_d53064875ab2c0e2391a464267078206\/fonts\/RobotoSlab-Normal",
+        "bold": "\/home\/rwzoycxb\/iphonecentre254.com\/wp-content\/uploads\/wpo_wcpdf_d53064875ab2c0e2391a464267078206\/fonts\/RobotoSlab-Bold",
+        "italic": "\/home\/rwzoycxb\/iphonecentre254.com\/wp-content\/uploads\/wpo_wcpdf_d53064875ab2c0e2391a464267078206\/fonts\/RobotoSlab-Italic",
+        "bold_italic": "\/home\/rwzoycxb\/iphonecentre254.com\/wp-content\/uploads\/wpo_wcpdf_d53064875ab2c0e2391a464267078206\/fonts\/RobotoSlab-BoldItalic"
+    },
+    "currencies": {
+        "normal": "\/home\/rwzoycxb\/iphonecentre254.com\/wp-content\/uploads\/wpo_wcpdf_d53064875ab2c0e2391a464267078206\/fonts\/currencies",
+        "bold": "\/home\/rwzoycxb\/iphonecentre254.com\/wp-content\/uploads\/wpo_wcpdf_d53064875ab2c0e2391a464267078206\/fonts\/currencies",
+        "italic": "\/home\/rwzoycxb\/iphonecentre254.com\/wp-content\/uploads\/wpo_wcpdf_d53064875ab2c0e2391a464267078206\/fonts\/currencies",
+        "bold_italic": "\/home\/rwzoycxb\/iphonecentre254.com\/wp-content\/uploads\/wpo_wcpdf_d53064875ab2c0e2391a464267078206\/fonts\/currencies"
+    }
+}

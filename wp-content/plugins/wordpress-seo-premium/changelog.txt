@@ -1,0 +1,8 @@
+*** Yoast SEO premium Changelog ***
+
+
+2024-08-20 - version 23.3
+* add -  Adds automatic scroll in AI Optimize when the first suggestion is out of view.
+* add -  Ensures that AI suggestions don't include unnecessary quotes.
+* update -  Bumps the minimum required version of Yoast SEO to 23.3.
+
